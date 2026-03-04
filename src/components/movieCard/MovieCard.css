@@ -1,0 +1,23 @@
+.card {
+    background-color: rgb(212, 214, 213);
+    float: left;
+    margin: 10px;
+    outline: 4px 1px #555;
+    width: 500px;
+    text-align: left;
+    padding: 10px;    
+    border-radius: 15px;
+}
+.card * {
+    padding: 5px;
+}
+.card img{
+    float: left;
+}
+.card a {
+    color: #000;
+}
+.title {
+    font-size: large;
+    font-weight: bold;;
+}

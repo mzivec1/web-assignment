@@ -1,0 +1,9 @@
+.navBar{
+    font-size: 18px;
+    background: #fff;
+}
+
+.navBar > a {
+    padding: 6px;
+    color:#333;
+}
